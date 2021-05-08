@@ -5,7 +5,7 @@ _Dependencies may change per distribution or OS._
 * [Linux](Compiling-on-Linux)
 * [Windows](Compiling-on-Windows)
 
-* *Untested [Mac OS X](https://github.com/loganmc10/m64p) instructions.*
+* *Untested [Mac OS X](Compiling-on-Mac-OS-X) instructions.*
 
 ***
 
