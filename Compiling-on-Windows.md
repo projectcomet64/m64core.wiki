@@ -10,6 +10,7 @@ This has only been tested with MinGW 64-bit.
 ```
 $ pacman -S make mingw-w64-x86_64-SDL2 mingw-w64-x86_64-qt5 mingw-w64-x86_64-gcc mingw-w64-x86_64-SDL2_net mingw-w64-x86_64-hidapi mingw-w64-x86_64-minizip p7zip mingw-w64-x86_64-libsamplerate mingw-w64-x86_64-cmake zip
 ```
+_Note: If you have a problem installing the dependencies above, you may need to run `$ pacman -Suy`._
 
 ## Building
 ```
