@@ -2,7 +2,7 @@
 Compiling on Windows requires [MSYS2](https://www.msys2.org/).<br>
 Upon opening the terminal, enter:
 ```
-$ pacman -Syu
+$ pacman -Suy
 ```
 
 ## Dependencies
