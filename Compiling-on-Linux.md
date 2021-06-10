@@ -3,7 +3,7 @@ This guide has been tested on Ubuntu 20.04 only. *Dependencies may change per di
 
 **Ubuntu**
 ```
-$ sudo apt install qt5-default libqt5websockets5 libsdl2-2.0-0 libsdl2-net-2.0-0 libhidapi-hidraw0 libminizip1 p7zip-full libsdl2-dev libhidapi-dev
+$ sudo apt install qt5-default libqt5websockets5 libsdl2-2.0-0 libsdl2-net-2.0-0 libhidapi-hidraw0 libminizip1 p7zip-full libsdl2-dev libhidapi-dev libpng-dev
 ```
 **Manjaro/Arch** - *Untested*
 ```
